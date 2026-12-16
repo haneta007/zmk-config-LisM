@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: lism}
 layers:
   Default Layer:
-  - {t: Q, h: 2x Esc}
+  - Q
   - W
   - E
   - R
@@ -12,16 +12,16 @@ layers:
   - O
   - P
   - A
-  - {t: S, h: '$$mdi:apple-keyboard-option$$'}
-  - {t: D, h: '$$mdi:apple-keyboard-shift$$'}
-  - {t: F, h: '$$mdi:apple-keyboard-command$$'}
-  - {t: G, h: '$$mdi:apple-keyboard-control$$'}
-  - {t: H, h: '$$mdi:apple-keyboard-control$$'}
-  - {t: J, h: '$$mdi:apple-keyboard-command$$'}
-  - {t: K, h: '$$mdi:apple-keyboard-shift$$'}
-  - {t: L, h: '$$mdi:apple-keyboard-option$$'}
-  - {t: ;, h: Mark Layer}
-  - Z
+  - S
+  - D
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - SEMI
+  - {t: Z, h: '$$mdi:apple-keyboard-shift$$'}
   - X
   - C
   - V
@@ -29,20 +29,20 @@ layers:
   - N
   - M
   - ','
-  - .
+  - {t: ., h: '$$mdi:arrow-up-bold$$'}
   - /
-  - {t: '$$mdi:backspace-reverse-outline$$', h: Device Layer}
-  - {t: Mouse Layer, h: toggle}
-  - {t: '$$mdi:keyboard-tab$$', h: Mouse Layer}
+  - $$mdi:apple-keyboard-control$$
+  - LEFT WIN
+  - $$mdi:apple-keyboard-option$$
   - $$mdi:pan-up$$
   - {t: '$$mdi:keyboard-space$$', h: Number Layer}
-  - {t: '$$mdi:keyboard-esc$$', h: Mark Layer}
+  - {t: '$$mdi:keyboard-space$$', h: Mark Layer}
   - {t: '$$mdi:backspace$$', h: Mark Layer}
-  - {t: '$$mdi:keyboard-return$$', h: Number Layer}
+  - {t: '$$mdi:keyboard-return$$', h: Mark Layer}
   - $$mdi:pan-up$$
-  - F7
-  - F10
-  - {t: F12, h: Device Layer}
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - {t: '$$mdi:arrow-right-bold$$', h: Device Layer}
   - $$mdi:pan-left$$
   - $$mdi:pan-down$$
   - $$mdi:pan-right$$
@@ -55,33 +55,38 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - $$mdi:keyboard-space$$
-  - $$mdi:page-previous-outline$$
-  - $$mdi:page-next-outline$$
-  - $$mdi:mouse-scroll-wheel$$
-  - {t: ▽, type: trans}
-  - '&mkp MB5'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - $$mdi:format-vertical-align-top$$
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - $$mdi:mouse-left-click-outline$$
+  - $$mdi:mouse-scroll-wheel$$
   - $$mdi:mouse-right-click-outline$$
-  - $$mdi:pan-up$$
-  - $$mdi:pan-down$$
-  - '&mkp MB4'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - $$mdi:format-vertical-align-bottom$$
-  - $$mdi:arrow-left-bold$$
-  - $$mdi:arrow-up-bold$$
-  - $$mdi:arrow-right-bold$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -89,58 +94,53 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - $$mdi:arrow-down-bold$$
-  - {t: ▽, type: trans}
-  - Gui+W
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Number Layer:
-  - {t: ▽, type: trans}
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
   - '7'
   - '8'
   - '9'
+  - '0'
   - '='
-  - F1
-  - F2
+  - F6
   - F7
+  - F8
+  - F9
   - F10
-  - $$mdi:apple-keyboard-shift$$
-  - '*'
-  - {t: '4', h: '$$mdi:apple-keyboard-option$$'}
-  - {t: '5', h: '$$mdi:apple-keyboard-shift$$'}
-  - {t: '6', h: '$$mdi:apple-keyboard-command$$'}
-  - {t: '-', h: '$$mdi:apple-keyboard-control$$'}
-  - $$mdi:mouse-left-click-outline$$
-  - $$mdi:arrow-left-bold$$
+  - '4'
+  - '5'
+  - '6'
+  - +
+  - '-'
+  - F11
   - $$mdi:arrow-up-bold$$
-  - $$mdi:arrow-right-bold$$
-  - $$mdi:apple-keyboard-command$$
-  - /
+  - F12
+  - '%'
+  - ':'
   - '1'
   - '2'
   - '3'
-  - +
-  - $$mdi:mouse-right-click-outline$$
-  - ''
+  - ASTRK
+  - /
+  - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
-  - ''
-  - $$mdi:apple-keyboard-option$$
+  - $$mdi:arrow-right-bold$$
+  - $$mdi:arrow-up-bold$$
+  - {type: held}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - $$mdi:arrow-up-bold$$
   - .
-  - '0'
-  - $$mdi:arrow-up-bold$$
-  - {t: LANG2, type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - LANG1
-  - $$mdi:arrow-up-bold$$
-  - $$mdi:skip-previous-outline$$
-  - $$mdi:skip-next-outline$$
-  - F12
+  - ^
+  - $
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-right-bold$$
@@ -152,44 +152,44 @@ layers:
   - F4
   - (
   - )
-  - ''
-  - '~'
-  - '!'
-  - '@'
-  - '#'
-  - $
+  - _
+  - (
+  - )
+  - '['
+  - ']'
+  - \
   - emoji
   - F5
   - '['
-  - ']'
-  - ''
-  - '`'
-  - _
+  - '-'
+  - AT
+  - '!'
   - ''''
   - '"'
-  - {t: \, type: held}
+  - '&'
+  - \
   - KP NUMLOCK
-  - F11
-  - '{'
-  - '}'
-  - ''
-  - '|'
+  - $$mdi:arrow-up-bold$$
+  - Meh+F1
+  - Meh+F2
+  - Meh+F3
+  - QUESTION
   - '%'
   - ^
-  - '&'
+  - $$mdi:arrow-up-bold$$
   - '*'
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - $$mdi:arrow-right-bold$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '0'
-  - {t: ▽, type: trans}
-  - $$mdi:keyboard-space$$
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: '$$mdi:keyboard-return$$', type: enter}
   - {t: ▽, type: trans}
-  - ''
-  - ''
-  - F12
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - $$mdi:arrow-right-bold$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -201,7 +201,7 @@ layers:
   - ''
   - ''
   - ''
-  - {t: CLR, h: 長押し, s: '$$mdi:bluetooth-off$$'}
+  - BT CLR
   - {h: '1', s: '$$mdi:bluetooth-connect$$'}
   - {h: '2', s: '$$mdi:bluetooth-connect$$'}
   - {h: '3', s: '$$mdi:bluetooth-connect$$'}
@@ -227,8 +227,8 @@ layers:
   - ''
   - ''
   - {t: '$$mdi:backup-restore$$', type: bootloader}
-  - {t: '$$mdi:progress-download$$', type: held}
-  - {t: CLR ALL, h: 長押し, s: '$$mdi:bluetooth-off$$'}
+  - $$mdi:progress-download$$
+  - BT CLR ALL
   - ''
   - ''
   - ''
@@ -238,7 +238,7 @@ layers:
   - ''
   - ''
   - ''
-  - $$mdi:progress-download$$
+  - {t: '$$mdi:progress-download$$', type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -246,30 +246,21 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [12, 13]
-  k: (
-  l: [Default Layer]
-- p: [11, 12]
-  k: '['
-  l: [Default Layer]
-- p: [11, 10]
-  k: '{'
-  l: [Default Layer]
-- p: [16, 17]
-  k: )
-  l: [Default Layer]
-- p: [17, 18]
-  k: ']'
-  l: [Default Layer]
-- p: [18, 19]
-  k: '}'
-  l: [Default Layer]
-- p: [6, 7]
-  k: '-'
-  l: [Default Layer]
-- p: [7, 8]
-  k: +
-  l: [Default Layer]
-- p: [1, 2]
-  k: '='
-  l: [Default Layer]
+- p: [1, 0]
+  k: $$mdi:keyboard-esc$$
+- p: [10, 11]
+  k: $$mdi:keyboard-tab$$
+- p: [8, 9]
+  k: $$mdi:backspace-reverse-outline$$
+- p: [36, 37]
+  k: Mouse Layer
+- p: [34, 35]
+  k: Mark Layer
+- p: [41, 40]
+  k: {t: Mark Layer, h: toggle}
+- p: [5, 6]
+  k: $$mdi:apple-keyboard-shift$$
+- p: [35, 13]
+  k: LANG2
+- p: [36, 16]
+  k: LANG1
