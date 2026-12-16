@@ -2,22 +2,32 @@ name: Build ZMK firmware
 on:
   workflow_dispatch:
   push:
-    branches: [ main ]
+    branches: [ main, feat/new-gen-port ]
     tags-ignore:
       - 'v*' # リリース用タグはrelease.yml側でビルドするので重複を避ける
     paths:
       - '.github/workflows/build.yml'
+      - 'CMakeLists.txt'
+      - 'Kconfig'
       - 'boards/**'
       - 'config/**'
+      - 'dts/**'
       - 'snippets/**'
+      - 'src/**'
+      - 'zephyr/**'
       - 'build.yaml'
       - 'THIRD-PARTY-LICENSES.txt'
   pull_request:
     paths:
       - '.github/workflows/build.yml'
+      - 'CMakeLists.txt'
+      - 'Kconfig'
       - 'boards/**'
       - 'config/**'
+      - 'dts/**'
       - 'snippets/**'
+      - 'src/**'
+      - 'zephyr/**'
       - 'build.yaml'
       - 'THIRD-PARTY-LICENSES.txt'
 

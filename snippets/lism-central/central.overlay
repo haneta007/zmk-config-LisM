@@ -6,15 +6,28 @@
 
 &peripheral_listener {
     status = "okay";
-    input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
-         &scroll_runtime_input_processor_peripheral &mouse_runtime_input_processor_peripheral>;
+    input-processors =
+        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+        <&scroll_runtime_input_processor_peripheral>,
+        <&lism_pointer_accel>,
+        <&mouse_runtime_input_processor_peripheral>;
 };
 
 &central_listener {
     status = "okay";
     device = <&module_trackball>;
     input-processors =
-        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
-         &scroll_runtime_input_processor_central &mouse_runtime_input_processor_central>;
+        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+        <&scroll_runtime_input_processor_central>,
+        <&lism_pointer_accel>,
+        <&mouse_runtime_input_processor_central>;
+
+    scroller {
+        layers = <2>;
+        input-processors =
+            <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+            <&lism_axis_lock>,
+            <&scroll_runtime_input_processor_central>;
+    };
 };
 
