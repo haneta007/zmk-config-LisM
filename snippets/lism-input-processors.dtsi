@@ -1,6 +1,23 @@
 #include <input/processors/runtime-input-processor.dtsi>
 
 / {
+    lism_pointer_accel: lism_pointer_accel {
+        compatible = "lism,input-processor-pointer-accel";
+        #input-processor-cells = <0>;
+        base-cpi = <608>;
+        max-cpi = <1000>;
+        accel-start = <2>;
+        accel-full = <12>;
+        track-remainders;
+    };
+
+    lism_axis_lock: lism_axis_lock {
+        compatible = "lism,input-processor-axis-lock";
+        #input-processor-cells = <0>;
+        decision-threshold = <12>;
+        unlock-timeout-ms = <180>;
+    };
+
     mouse_runtime_input_processor_central: mouse_runtime_input_processor_central {
         compatible = "zmk,input-processor-runtime";
         processor-label = "central";
@@ -12,6 +29,10 @@
         rotation-degrees = <0>;
         track-remainders;
 
+        temp-layer-enabled;
+        temp-layer = <1>;
+        temp-layer-activation-delay-ms = <0>;
+        temp-layer-deactivation-delay-ms = <1000>;
         temp-layer-transparent-behavior = <&trans>;
         temp-layer-kp-behavior = <&kp>;
         temp-layer-keep-keycodes = <LEFT_CONTROL LEFT_SHIFT LEFT_ALT LEFT_GUI RIGHT_CONTROL RIGHT_SHIFT RIGHT_ALT RIGHT_GUI>;
@@ -30,6 +51,10 @@
         rotation-degrees = <0>;
         track-remainders;
 
+        temp-layer-enabled;
+        temp-layer = <1>;
+        temp-layer-activation-delay-ms = <0>;
+        temp-layer-deactivation-delay-ms = <1000>;
         temp-layer-transparent-behavior = <&trans>;
         temp-layer-kp-behavior = <&kp>;
         temp-layer-keep-keycodes = <LEFT_CONTROL LEFT_SHIFT LEFT_ALT LEFT_GUI RIGHT_CONTROL RIGHT_SHIFT RIGHT_ALT RIGHT_GUI>;
@@ -53,12 +78,12 @@
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
         scale-multiplier = <1>;
-        scale-divisor = <60>;
+        scale-divisor = <16>;
         rotation-degrees = <0>;
         track-remainders;
         xy-to-scroll-enabled;
         y-invert;
-        active-layers = <0x80>;
+        active-layers = <0x04>;
 
         temp-layer-transparent-behavior = <&trans>;
         temp-layer-kp-behavior = <&kp>;
@@ -74,12 +99,12 @@
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
         scale-multiplier = <1>;
-        scale-divisor = <60>;
+        scale-divisor = <16>;
         rotation-degrees = <0>;
         track-remainders;
         xy-to-scroll-enabled;
         y-invert;
-        active-layers = <0x80>;
+        active-layers = <0x04>;
 
         temp-layer-transparent-behavior = <&trans>;
         temp-layer-kp-behavior = <&kp>;
